@@ -8,11 +8,13 @@ Play **Can 'Em All** with **two to four players** using this unofficial mod for 
 2. Run **CanEmAllCoop-Setup.exe**. It finds your Steam library and checks the game version. If necessary, choose the game executable using **Choose folder**.
 3. Click the yellow button to install or update. Leave the desktop shortcut selected if you want a quick way to check for patches before playing.
 
-Everyone needs their own copy of the game and the same co-op version. Update all machines to **v0.4.0** before joining a four-player shift. You only need the setup EXE. The `.ceaupdate` file is for the updater.
+Everyone needs their own copy of the game and the same co-op version. You only need the setup EXE. The `.ceaupdate` file is for the updater.
 
 ### Start a shift
 
-- **Host** — Start or continue a game. Press **F8 → Steam friends** and choose **Host for friend** beside the first guest. For each additional guest, open **F8 → + Add friend → Reserve slot**. Click **Invite** next to a reserved name to send a Steam invitation.
+Choose **Multiplayer** next to **Settings** in the main menu or pause menu. **F8** opens the same panel. Click the search field or press **Ctrl+F** to filter by part of a Steam name or SteamID. Scroll with the wheel, drag the scrollbar or use Page Up and Page Down. **Clear** shows the full list again.
+
+- **Host** — Start or continue a game. Open **Multiplayer → Steam friends** and choose **Host for friend** beside the first guest. For each additional guest, open **Multiplayer → + Add friend → Reserve slot**. Click **Invite** next to a reserved name to send a Steam invitation.
 - **Guest** — Stay on the main menu. Open **Multiplayer → Steam friends**, refresh and select **Join shift**. If the host sent a Steam invitation, accept it and confirm in the game.
 - **If the list is empty** — The host can use **Copy** next to a reserved name. Steam codes are specific to the selected player. That guest copies their own code and presses **F8 → P → J** from the main menu. Keep codes private.
 
