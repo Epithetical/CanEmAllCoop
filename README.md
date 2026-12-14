@@ -14,9 +14,10 @@ Everyone needs their own copy of the game and the same co-op version. You only n
 
 Choose **Multiplayer** next to **Settings** in the main menu or pause menu. **F8** opens the same panel. Click the search field or press **Ctrl+F** to filter by part of a Steam name or SteamID. Scroll with the wheel, drag the scrollbar or use Page Up and Page Down. **Clear** shows the full list again.
 
-- **Host** — Start or continue a game. Open **Multiplayer → Steam friends** and choose **Host for friend** beside the first guest. For each additional guest, open **Multiplayer → + Add friend → Reserve slot**. Click **Invite** next to a reserved name to send a Steam invitation.
-- **Guest** — Stay on the main menu. Open **Multiplayer → Steam friends**, refresh and select **Join shift**. If the host sent a Steam invitation, accept it and confirm in the game.
-- **If the list is empty** — The host can use **Copy** next to a reserved name. Steam codes are specific to the selected player. That guest copies their own code and presses **F8 → P → J** from the main menu. Keep codes private.
+- **Open to friends** — Start or continue a game, then select **Multiplayer → Open to Steam friends**. Up to three Steam friends can join without a reservation or invitation. The shift stays open across days. A place becomes available again when someone leaves. Choose **Switch to invite only** to stop open joins while keeping the current players connected.
+- **Join a friend** — From the main menu, select **Multiplayer → Steam friends → Join shift** beside your host. Available shifts refresh automatically. You can also choose **Join Game** from Steam when available, then confirm in the game.
+- **Private shift** — Choose **Host privately** next to the first guest. Use **+ Add friend → Reserve slot** for additional guests. Click **Invite** next to a name to send a Steam invitation.
+- **Private code** — If the friend list is empty, the host can choose **Copy** next to a reserved name. Each Steam code works for just that player. The guest copies their own code and presses **F8 → P → J** from the main menu. Keep codes private.
 
 For a trusted local network, choose **Manual / LAN**, select the host’s private network address and **Host on LAN**. All three guests can use the same LAN code.
 
