@@ -8,7 +8,7 @@ Play **Can 'Em All** with **two to four players** using this unofficial mod for 
 2. Run **CanEmAllCoop-Booter.exe**. It finds your Steam library and checks the game, MelonLoader and mod. Use **Choose folder** if your Steam library isn’t detected.
 3. Click the yellow button and keep the desktop shortcut selected. Use **Can 'Em All Co-op Booter** for multiplayer. Open the game directly through Steam for normal single player.
 
-**Already on v0.5.0?** Close the game on each PC, open the existing Booter and choose **Update to v0.5.2**. Host and guests should all update before joining.
+**Already using the Booter?** Close the game on each PC, open the Booter and choose **Update to v0.5.4**. Host and guests should all update before joining.
 
 **Updating from 0.4.x** — Run the new Booter once to switch to vanilla Steam launches. Older shortcuts can update the mod without upgrading the launcher. The Setup.exe download is an identical compatibility copy of the Booter. You only need one EXE. The `.ceaupdate` file is for the updater.
 
@@ -26,7 +26,7 @@ For a trusted local network, choose **Manual / LAN**, select the host’s privat
 
 ### During a shift
 
-- Only the host operates the elevator. Guests see who they’re waiting for while the host heads to the elevator. When the host clicks **Next Day** after upgrades, everyone sees a three-second countdown before the next shift.
+- Only the host operates the elevator. A three-second countdown starts when the host steps on the elevator pad at closing time. Stepping off cancels it. After upgrades, clicking **Next Day** starts a separate three-second countdown before the next shift.
 - Everyone can buy upgrades with shared funds. While waiting at the desk, guests can play **F8 → Sort cans**. It ends automatically when the next shift starts and has no effect on money or upgrades.
 - Each worker has a separate vacuum. Co-op loads carry over to the next shift during a connected session. **F9** regroups a guest with the host. Press **G** to wave.
 - **Escape** opens the guest’s game menu and settings while the host keeps playing. **F8** opens co-op.
